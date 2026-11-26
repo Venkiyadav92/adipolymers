@@ -9,13 +9,26 @@
   overflow: hidden;
   display: flex;
   align-items: center;
+
   background:
-    linear-gradient(90deg, rgba($color-dark, 0.90) 0%, rgba($color-dark, 0.64) 38%, rgba($color-dark, 0.32) 100%),
+    linear-gradient(
+      135deg,
+      rgba(2, 48, 35, 0.65),
+      rgba(0, 77, 55, 0.55),
+      rgba(16, 120, 82, 0.35)
+    ),
+    radial-gradient(
+      circle at top left,
+      rgba(80, 200, 140, 0.22),
+      transparent 45%
+    ),
     url('/assets/images/servicepic1.jpg');
+
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
   background-attachment: scroll;
+
   transform: translateZ(0);
   backface-visibility: hidden;
 
@@ -129,11 +142,23 @@
 // --- Mission & Vision ---
 .about-mission {
   background:
-    linear-gradient(135deg, rgba($color-dark, 0.84) 0%, rgba($color-dark, 0.58) 100%),
+    linear-gradient(
+      135deg,
+      rgba(2, 48, 35, 0.65),
+      rgba(2, 67, 48, 0.55),
+      rgba(11, 84, 57, 0.35)
+    ),
+    radial-gradient(
+      circle at top left,
+      rgba(31, 86, 58, 0.22),
+      transparent 45%
+    ),
     url('/assets/images/pinmachine1.webp');
+
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
+
   position: relative;
   isolation: isolate;
   transform: translateZ(0);
